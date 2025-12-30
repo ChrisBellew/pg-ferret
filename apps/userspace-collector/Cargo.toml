@@ -5,7 +5,7 @@ edition = "2021"
 publish = false
 
 [dependencies]
-aya = "0.12"
+aya = "0.13"
 aya-log = "0.2"
 clap = { version = "4.1", features = ["derive"] }
 pg-ferret-shared = { path = "../shared", features = ["user"] }
@@ -37,3 +37,7 @@ tonic = { version = "0.11.0", features = ["tls-roots", "tls"] }
 [[bin]]
 name = "userspace-collector"
 path = "src/main.rs"
+
+[[bin]]
+name = "trace_test"
+path = "src/trace_test.rs"
